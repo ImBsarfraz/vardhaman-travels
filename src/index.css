@@ -45,3 +45,25 @@ footer button:hover {
   transform: translateY(-3px);
   transition: all 0.3s ease;
 }
+.hover-zoom:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Responsive Hero Image Tweaks */
+.hero-img {
+  max-width: 80%;
+  height: auto;
+}
+
+@media (min-width: 992px) {
+  .hero-img {
+    max-width: 65%; /* smaller on desktop */
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-img {
+    margin-top: 30px; /* adds space on mobile */
+  }
+}
