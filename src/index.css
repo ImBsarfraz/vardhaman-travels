@@ -1,0 +1,47 @@
+.offer-card {
+  border-radius: 15px;
+  transition: all 0.4s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 128, 0, 0.2);
+}
+
+.offer-card i:hover {
+  color: #198754 !important;
+  /* Bootstrap success green */
+  transform: scale(1.1);
+}
+
+.text-purple {
+  color: #6f42c1 !important;
+}
+
+.btn-secondary {
+  background-color: #6f42c1 !important;
+  border-color: #6f42c1 !important;
+}
+
+.hover-success:hover {
+  background-color: #19875410;
+  border-color: #198754;
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(25, 135, 84, 0.2);
+}
+
+.hover-success:hover i,
+.hover-success:hover h4 {
+  color: #198754 !important;
+}
+
+footer a:hover {
+  color: #198754 !important;
+  text-decoration: underline;
+}
+
+footer button:hover {
+  background-color: #157347 !important;
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
