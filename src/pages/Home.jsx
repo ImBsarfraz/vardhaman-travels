@@ -11,7 +11,7 @@ const Home = () => {
   const [offerData, setOfferData] = useState([]);
 
   useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
+    AOS.init({ duration: 1500, once: true });
     setCardData(CardData);
     setOfferData(OurOffers);
   }, []);
