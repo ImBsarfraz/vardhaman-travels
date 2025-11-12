@@ -1,3 +1,9 @@
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
 .offer-card {
   border-radius: 15px;
   transition: all 0.4s ease;
@@ -35,16 +41,6 @@
   color: #198754 !important;
 }
 
-footer a:hover {
-  color: #198754 !important;
-  text-decoration: underline;
-}
-
-footer button:hover {
-  background-color: #157347 !important;
-  transform: translateY(-3px);
-  transition: all 0.3s ease;
-}
 .hover-zoom:hover {
   transform: translateY(-5px);
   transition: transform 0.3s ease;
@@ -56,14 +52,95 @@ footer button:hover {
   height: auto;
 }
 
+.booking-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(40, 167, 69, 0.3);
+}
+
+@keyframes moveTaxi {
+  0% {
+    transform: translateX(0px);
+  }
+
+  50% {
+    transform: translateX(20px);
+  }
+
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes floatLight {
+  0% {
+    transform: translateY(0px) scale(1);
+  }
+
+  100% {
+    transform: translateY(-20px) scale(1.1);
+  }
+}
+
+.step-icon-wrapper:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 179, 90, 0.25);
+}
+
+.step-icon-wrapper:hover .underline {
+  width: 100px !important;
+}
+
+
+
+
+footer a:hover {
+  color: #198754 !important;
+  text-decoration: underline;
+}
+
+footer button:hover {
+  background-color: #157347 !important;
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+
+
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-image {
+    max-width: 90%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
 @media (min-width: 992px) {
   .hero-img {
-    max-width: 65%; /* smaller on desktop */
+    max-width: 65%;
+    /* smaller on desktop */
   }
 }
 
 @media (max-width: 767px) {
   .hero-img {
-    margin-top: 30px; /* adds space on mobile */
+    margin-top: 30px;
+    /* adds space on mobile */
+  }
+}
+
+@media (max-width: 576px) {
+  .step-icon-wrapper {
+    width: 90px !important;
+    height: 90px !important;
+    font-size: 28px !important;
   }
 }

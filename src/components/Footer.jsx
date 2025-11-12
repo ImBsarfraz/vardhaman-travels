@@ -25,10 +25,10 @@ const Footer = () => {
                         <p className="mb-1">
                             <i className="fa-solid fa-envelope me-2 text-success"></i>
                             <a
-                                href="mailto:shahrukb78@gmail.com"
+                                href="mailto:vardhamantravel290@gmail.com"
                                 className="text-light text-decoration-none"
                             >
-                                shahrukb78@gmail.com
+                                vardhamantravel290@gmail.com
                             </a>
                         </p>
                         <p className="mb-1">
@@ -38,15 +38,6 @@ const Footer = () => {
                                 className="text-light text-decoration-none"
                             >
                                 (+91) 7277290290
-                            </a>
-                        </p>
-                        <p>
-                            <i className="fa-solid fa-phone-volume me-2 text-success"></i>
-                            <a
-                                href="tel:+919096180205"
-                                className="text-light text-decoration-none"
-                            >
-                                (+91) 9096180205
                             </a>
                         </p>
                     </div>

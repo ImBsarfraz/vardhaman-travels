@@ -3,18 +3,18 @@ import React from "react";
 export const CardData = [
     {
         image: "./assets/ahmednagar to pune swift.png",
-        title: "Swift Dzire Ahmednagar To Pune",
-        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel"
+        title: "Swift Dzire",
+        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel across major routes like Ahmednagar–Pune, Pune–Ahmednagar, Nashik, and Aurangabad."
     },
     {
         image: "./assets/ahmednagar to pune ertiga.png",
-        title: "Ertiga Ahmednagar To Pune",
-        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel"
+        title: "Ertiga",
+        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel across major routes like Ahmednagar–Pune, Pune–Ahmednagar, Nashik, and Aurangabad."
     },
     {
         image: "./assets/ahmednagar to pune aura.png",
-        title: "Hyundai Aura Ahmednagar To Pune",
-        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel"
+        title: "Hyundai Aura",
+        description: "Low-Cost Rides. Safe, Secure, and Reliable Travel across major routes like Ahmednagar–Pune, Pune–Ahmednagar, Nashik, and Aurangabad."
     },
 
 ];
@@ -141,3 +141,53 @@ export const ServicesData = [
         "Travel more and save more! Enjoy exclusive offers, seasonal discounts, and special promos on your rides — because great journeys shouldn’t cost a fortune.",
     },
   ];
+
+  export const StepsData = [
+    {
+      id: 1,
+      title: "Booking a Taxi",
+      subtitle: "Pickup & Drop Location",
+      icon: "fa-solid fa-taxi",
+    },
+    {
+      id: 2,
+      title: "Get a Driver",
+      subtitle: "Professional Chauffeurs",
+      icon: "fa-solid fa-user-tie",
+    },
+    {
+      id: 3,
+      title: "Pay your Taxi",
+      subtitle: "Pay Later By UPI / Cash",
+      icon: "fa-solid fa-wallet",
+    },
+    {
+      id: 4,
+      title: "Enjoy your Ride",
+      subtitle: "Safety & Comfort",
+      icon: "fa-solid fa-car-side",
+    },
+  ];
+
+  export  const DestinationsData = [
+  {
+    title: "Ahmednagar To Pune",
+    image: "./assets/ahmednagar to pune.avif",
+    desc: "Safe, comfortable, and affordable cab rides from Ahmednagar to Pune — 24x7 service at your doorstep.",
+  },
+  {
+    title: "Pune To Ahmednagar",
+    image: "./assets/pune to ahmednagar.avif",
+    desc: "Enjoy a smooth and fast Pune to Ahmednagar journey with professional drivers and flexible payment options.",
+  },
+  {
+    title: "Ahmednagar To Nashik",
+    image: "./assets/ahmednagar to nashik.avif",
+    desc: "Experience a hassle-free and scenic ride from Ahmednagar to Nashik with well-maintained taxis.",
+  },
+  {
+    title: "Ahmednagar To Aurangabad",
+    image: "./assets/ahmednagar to aurangabad.avif",
+    desc: "Travel conveniently to Aurangabad from Ahmednagar with our reliable and affordable taxi services.",
+  },
+];
