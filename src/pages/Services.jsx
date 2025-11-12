@@ -6,8 +6,13 @@ import ProgressSection from '../components/ProgressSection'
 import WhyChooseUs from '../components/WhyChooseUs'
 import PackagesSection from '../components/PackagesSection'
 import BookNow from '../components/BookNow'
+import { useNavigate } from 'react-router-dom'
 
 const Services = () => {
+  const navigate = useNavigate();
+  const handleClick = () => {
+    navigate("/");
+  }
   return (
     <>
       <section
@@ -44,7 +49,7 @@ const Services = () => {
             Ahmednagar–Pune, Pune–Ahmednagar, Nashik, and Aurangabad.
           </p>
 
-          <button className="btn btn-success btn-lg px-4 py-2 shadow-sm">
+          <button onClick={handleClick} className="btn btn-success btn-lg px-4 py-2 shadow-sm">
             <i className="fa-solid fa-car-side me-2"></i> View All Services
           </button>
         </div>

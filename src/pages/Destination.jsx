@@ -15,7 +15,6 @@ const Destination = () => {
       {/* ================= HERO SECTION ================= */}
       <div className="container-fluid py-5 bg-light overflow-hidden" style={{
           background: "linear-gradient(rgba(221, 248, 231, 0.62), rgba(206, 240, 218, 0.6))",
-          height: "90vh",
         }}>
         <PuneToAhmednagarHero />
       </div>

@@ -20,18 +20,11 @@ const Home = () => {
   return (
     <>
       {/* ================= HERO SECTION ================= */}
-      <section
-        className="hero-section d-flex align-items-center text-center text-dark position-relative"
-        style={{
+        <div className="container-fluid text-dark p-5 overflow-hidden" style={{
           background: "linear-gradient(rgba(221, 248, 231, 0.62), rgba(206, 240, 218, 0.6))",
-          height: "90vh",
-        }}
-      >
-        <div className="container-fluid py-5 overflow-hidden">
+        }}>
           <HeroSection />
         </div>
-      </section>
-
 
       {/* ================= TOP ROUTES ================= */}
       <DestinationsSection />
