@@ -69,9 +69,7 @@ const Footer = () => {
 
                     </p>
                     <p className="small mt-1">
-                        © {new Date().getFullYear()} Vardhaman Travels — All Rights
-                        Reserved Designed by{" "}
-                        <a className="text-success fw-semibold" style={{ textDecoration: "none" }} href="https://official-sarfraz-website.vercel.app">Sarfraz Bagwan</a>
+                        © {new Date().getFullYear()} Vardhaman Travels — All Rights Reserved | Designed by <a className="text-success fw-semibold" style={{ textDecoration: "none" }} href="https://official-sarfraz-website.vercel.app">Sarfraz Bagwan</a>
                     </p>
                 </div>
             </div>
