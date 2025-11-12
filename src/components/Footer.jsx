@@ -66,12 +66,12 @@ const Footer = () => {
                 {/* Bottom Section */}
                 <div className="text-center">
                     <p className="mb-0 text-secondary">
-                        © {new Date().getFullYear()} Vardhaman Cab Service — All Rights
-                        Reserved.
+
                     </p>
                     <p className="small mt-1">
-                        Designed & Developed by{" "}
-                        <a className="text-success fw-semibold" style={{textDecoration: "none"}} href="https://official-sarfraz-website.vercel.app">Sarfraz Bagwan</a>
+                        © {new Date().getFullYear()} Vardhaman Travels — All Rights
+                        Reserved Designed by{" "}
+                        <a className="text-success fw-semibold" style={{ textDecoration: "none" }} href="https://official-sarfraz-website.vercel.app">Sarfraz Bagwan</a>
                     </p>
                 </div>
             </div>
