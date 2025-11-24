@@ -22,7 +22,7 @@ const AppNavbar = () => {
                                 <Nav.Link className="fw-medium mx-2">About</Nav.Link>
                             </LinkContainer>
                             <LinkContainer to="/ahmednagar-to-pune-taxi">
-                                <Nav.Link className="fw-medium mx-2">Ahmednagar To Pune</Nav.Link>
+                                <Nav.Link className="fw-medium mx-2">Ahmednagar To Aurangabad</Nav.Link>
                             </LinkContainer>
                             <LinkContainer to="/services">
                                 <Nav.Link className="fw-medium mx-2">Services</Nav.Link>

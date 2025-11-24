@@ -20,11 +20,11 @@ const Home = () => {
   return (
     <>
       {/* ================= HERO SECTION ================= */}
-        <div className="container-fluid text-dark p-5 overflow-hidden" style={{
-          background: "linear-gradient(rgba(221, 248, 231, 0.62), rgba(206, 240, 218, 0.6))",
-        }}>
-          <HeroSection />
-        </div>
+      <div className="container-fluid text-dark p-5 overflow-hidden" style={{
+        background: "linear-gradient(rgba(221, 248, 231, 0.62), rgba(206, 240, 218, 0.6))",
+      }}>
+        <HeroSection />
+      </div>
 
       {/* ================= TOP ROUTES ================= */}
       <DestinationsSection />
@@ -33,7 +33,18 @@ const Home = () => {
       <OffersCard />
 
       {/* ================= SERVICES ================= */}
-
+      <div className="container text-center p-5" data-aos="fade-up">
+        <h6 className="text-success fw-semibold">
+          <i className="fa-solid fa-gift me-2"></i>What We Offer for Ahmednagar To Pune Cab
+        </h6>
+        <h1 className="fw-bold mb-3">
+          We Offer The Best For You<span className="text-success">.</span>
+        </h1>
+        <p className="text-muted w-75 mx-auto">
+          From daily commutes to weekend getaways, enjoy safe, affordable, and
+          on-time travel starting at ₹70 only!
+        </p>
+      </div>
       <OffersSection />
 
       {/* ================= ABOUT SECTION ================= */}
@@ -57,7 +68,7 @@ const Home = () => {
       <PackagesSection />
 
       {/* ================= Booking Section ================= */}
-      <div className="container">
+      <div className="container p-5">
         <div className="row">
           <div className="col-md-12 text-center">
             <h6 className='text-success fw-semibold text-uppercase'>Ahmednagar To Pune Cab/Taxi Service On One Click</h6>

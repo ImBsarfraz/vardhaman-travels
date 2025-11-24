@@ -17,7 +17,7 @@ const PuneToAhmednagarHero = () => {
                         <i className="fa-solid fa-taxi me-2"></i>Vardhaman — Most Trusted Cab
                     </h6>
                     <h1 className="fw-bold display-5 lh-sm mb-3">
-                        Pune <span className="text-success">→</span> Ahmednagar <br />
+                        Ahmednagar <span className="text-success">→</span> Aurangabad <br />
                         Taxi Service<span className="text-success">.</span>
                     </h1>
                     <p className="text-secondary fs-5">
